@@ -7,19 +7,13 @@ web video player for movies series etc ussing pyhton html and css, its very simp
 
 ## INSTALL OR UPDATE
 1. Extract the entire ZIP to a normal folder (do not run the BAT file inside the ZIP).
-2. If you already had Fotograma 1.0, close its server window before updating.
-     Copy the files from the new version over the previous folder. Keep
-     catalogo.json: your library, categories, tags, notes, and favorites are
-     stored there. Make a backup copy of that file before updating. The ZIP does
-     not include catalogo.json and does not overwrite your data. Version 2.0
-     interprets single categories from version 1.0 as a one-item category list.
-3. If you do not have Python, install it from https://www.python.org/downloads/
+2. If you do not have Python, install it from https://www.python.org/downloads/
      and check Add Python to PATH. You can verify it with `py --version`.
-4. Double-click Iniciar.bat. http://127.0.0.1:8765 will open.
+3. Double-click Iniciar.bat. http://127.0.0.1:8765 will open.
      Keep the black console window open while using the app.
-5. Click Choose folder (Elegir carpeta). Browse for or type the full path of the
+4. Click Choose folder (Elegir carpeta). Browse for or type the full path of the
      main folder, for example D:\Multimedia. Click Scan folder (Analizar carpeta).
-6. Click a cover to open the video. If there are multiple videos, pick one from the list.
+5. Click a cover to open the video. If there are multiple videos, pick one from the list.
      The arrows show the other photos in that folder. Click the title or the
      three dots to open the details, edit classifications, and view the
      original paths.
