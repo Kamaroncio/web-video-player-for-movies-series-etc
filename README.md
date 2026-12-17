@@ -10,9 +10,9 @@ web video player for movies series etc ussing pyhton html and css, its very simp
 2. If you do not have Python, install it from https://www.python.org/downloads/
      and check Add Python to PATH. You can verify it with `py --version`.
 3. Double-click Iniciar.bat. http://127.0.0.1:8765 will open.
-     Keep the black console window open while using the app.
-4. Click Choose folder (Elegir carpeta). Browse for or type the full path of the
-     main folder, for example D:\Multimedia. Click Scan folder (Analizar carpeta).
+     Keep the console window open while using the app.
+4. Click Choose folder. Browse for or type the full path of the
+     main folder, for example D:\Multimedia. Click Scan folder.
 5. Click a cover to open the video. If there are multiple videos, pick one from the list.
      The arrows show the other photos in that folder. Click the title or the
      three dots to open the details, edit classifications, and view the
@@ -20,21 +20,21 @@ web video player for movies series etc ussing pyhton html and css, its very simp
 
 ## EXAMPLE STRUCTURE
   D:\Multimedia\          <- select this folder
-      Pelis\
+      films\
           AAA1\
               video.mkv
-              portada.jpg
-              otra.png
+              img.jpg
+              img2.png
           AAA2\
               pelicula.mp4
               portada.webp
       Series\
           BBB1\
-              episodio1.mp4
-              episodio2.mp4
-              imagen.jpg
+              ep1.mp4
+              ep2.mp4
+              img.jpg
 
-  Result: three entries named AAA1, AAA2, and BBB1. Categories: Pelis and
+  Result: three entries named AAA1, AAA2, and BBB1. Categories: films and
   Series. Only one entry is created per folder with videos directly inside.
   If there are deeper levels, the automatic category includes the full parent path.
   Folders without videos do not become entries. Without images, a neutral cover
@@ -43,10 +43,10 @@ web video player for movies series etc ussing pyhton html and css, its very simp
 
 ## MULTIPLE CATEGORIES AND TAGS
 - Click the three dots or an entry's name.
-- Uncheck "Use automatic category" ("Usar categoría automática"). Type one category per line:
-      Pelis
-      Acción
-      Ciencia ficción
+- Uncheck "Use automatic category". Type one category per line:
+      films
+      Action
+      Romance
 - Tags are also entered one per line, for example Pendiente, 4K, Favoritas
     (each on its own line). Categories and tags appear in the sidebar and
     update when saved.
