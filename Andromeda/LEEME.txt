@@ -1,0 +1,19 @@
+ANDROMEDA | Catálogo multimedia local
+=====================================
+
+Inicio rápido
+  1. Instala Python 3.10 o posterior: https://www.python.org/downloads/
+  2. Ejecuta Iniciar.bat y abre http://127.0.0.1:8765.
+  3. Selecciona la carpeta raíz de tu colección y analiza sus archivos.
+
+Portadas desde vídeos
+  La función Elegir fotograma requiere FFmpeg y FFprobe. Instálalos con
+  `winget install --id Gyan.FFmpeg --exact` o colócalos en tools/ffmpeg/bin/.
+  Reinicia Andromeda, selecciona el vídeo y el instante, previsualiza y guarda.
+
+Copia de seguridad
+  Conserva catalogo.json y catalogo-portadas/ al actualizar. Son datos locales,
+  no se deben publicar en GitHub. No se modifican los archivos originales.
+
+Documentación completa
+  Consulta README.md (inglés) y LEEME.md (español) en la raíz del repositorio.
